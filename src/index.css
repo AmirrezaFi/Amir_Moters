@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@theme { --font-sans: "Vazirmatn", system-ui, sans-serif; --color-gold: #c9a24b; }
+body { @apply bg-white text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100 antialiased; }
+.autoplay-progress { position: absolute; right: 16px; bottom: 16px; z-index: 10; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; color: var(--swiper-theme-color); }
+.autoplay-progress svg { --progress: 0; position: absolute; left: 0; top: 0; width: 100%; height: 100%; fill: none; stroke: var(--swiper-theme-color); stroke-width: 4px; stroke-dasharray: 125.6; stroke-dashoffset: calc(125.6px * (1 - var(--progress))); transform: rotate(-90deg); }

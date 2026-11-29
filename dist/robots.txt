@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /admin
+Disallow: /cart
+Disallow: /profile
+Sitemap: https://farsimotors.example/sitemap.xml

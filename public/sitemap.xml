@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://farsimotors.example</loc></url>
+<url><loc>https://farsimotors.example/cars</loc></url>
+<url><loc>https://farsimotors.example/about</loc></url>
+<url><loc>https://farsimotors.example/contact</loc></url>
+<url><loc>https://farsimotors.example/faq</loc></url>
+<url><loc>https://farsimotors.example/cars/1</loc></url>
+<url><loc>https://farsimotors.example/cars/2</loc></url>
+<url><loc>https://farsimotors.example/cars/3</loc></url>
+<url><loc>https://farsimotors.example/cars/4</loc></url>
+<url><loc>https://farsimotors.example/cars/5</loc></url>
+<url><loc>https://farsimotors.example/cars/6</loc></url>
+<url><loc>https://farsimotors.example/cars/7</loc></url>
+<url><loc>https://farsimotors.example/cars/8</loc></url>
+</urlset>
